@@ -1,5 +1,5 @@
 ---
-name: qa-create-tests
+name: qa-draft-tests
 description: >-
   Generate structured QA test cases from a Jira story, GitHub issue, links, or
   .md specification plus PR/code changes using three focused sub-agents
@@ -8,7 +8,7 @@ description: >-
   draft, or update QA test cases for a story, ticket, issue, spec, or PR.
 ---
 
-# QA Create Tests
+# QA Draft Tests
 
 Orchestrate three single-purpose sub-agents. Keep each sub-agent scoped to its own job.
 
